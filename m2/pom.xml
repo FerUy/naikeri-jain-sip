@@ -4,7 +4,7 @@
 
 	<groupId>javax.sip</groupId>
 	<artifactId>jain-sip</artifactId>
-	<version>1.2.0</version>
+	<version>1.4.0-SNAPSHOT</version>
 
 	<packaging>pom</packaging>
 
@@ -64,6 +64,9 @@
 	<properties>
 		<project.build.sourceEncoding>ISO-8859-1</project.build.sourceEncoding>
 		<maven.compiler.release>11</maven.compiler.release>
+
+		<!-- Naikeri Artifactory base URL; override via -Dnaikeri.artifactory.url=... or settings.xml -->
+		<naikeri.artifactory.url>https://ec2-56-126-119-82.sa-east-1.compute.amazonaws.com/artifactory/libs-release-local</naikeri.artifactory.url>
 	</properties>
 
 	<profiles>
@@ -103,7 +106,19 @@
 		    </profile>
 	</profiles>
 
-
+	<!-- Naikeri CI/CD: releases are deployed to Artifactory -->
+	<distributionManagement>
+		<repository>
+			<id>naikeri</id>
+			<name>localhost-releases</name>
+			<url>${naikeri.artifactory.url}</url>
+		</repository>
+		<snapshotRepository>
+			<id>naikeri</id>
+			<name>localhost-snapshots</name>
+			<url>${naikeri.artifactory.url}</url>
+		</snapshotRepository>
+	</distributionManagement>
 
 	<build>	
 		<plugins>	
@@ -115,9 +130,9 @@
 	</build>
 
 	<scm>
-		<connection>scm:git:https://code.google.com/p/jain-sip/</connection>
-		<developerConnection>scm:git:https://code.google.com/p/jain-sip/</developerConnection>
-		<url>https://code.google.com/p/jain-sip/</url>
+		<connection>scm:git:https://github.com/FerUy/naikeri-jain-sip.git</connection>
+		<developerConnection>scm:git:https://github.com/FerUy/naikeri-jain-sip.git</developerConnection>
+		<url>https://github.com/FerUy/naikeri-jain-sip</url>
 	</scm>
 
 </project>
