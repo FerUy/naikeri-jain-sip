@@ -73,14 +73,6 @@
 
 	<profiles>
 		<profile>
-			<activation>
-				<jdk>1.7</jdk>
-			</activation>
-			<modules>
-				<module>jain-sip-sctp</module>
-			</modules>
-		</profile>
-		<profile>
 		      <id>release-sign-artifacts</id>
 		      <activation>
 			<property>
