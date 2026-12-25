@@ -320,7 +320,7 @@ c:/jakarta-ant/bin/ant all
                   <javac debug="${javac.debug}" debuglevel="${javac.debuglevel}" 
                 	  nowarn="${javac.nowarn}" deprecation="${javac.deprecation}" 
                 		optimize="${javac.optimize}" srcdir="${srcroot}" 
-                		source="1.7" target="1.7" 
+                		source="11" target="11" 
                 		includes="gov/nist/javax/sip/stack/sctp/**/*.java" destdir="${classes}">
                 		<classpath>
                 		  <pathelement location="${classes}" />
@@ -943,7 +943,7 @@ c:/jakarta-ant/bin/ant all
 		<echo>Building SIP Library for android</echo>
 		<javac debug="${javac.debug}" debuglevel="${javac.debuglevel}"
 			nowarn="${javac.nowarn}" deprecation="${javac.deprecation}" optimize="${javac.optimize}"
-			srcdir="${srcroot}" source="1.7" target="1.7" encoding="${source.encoding}"
+			srcdir="${srcroot}" source="11" target="11" encoding="${source.encoding}"
 			includes="android/**/*.java," destdir="${classes}">
 			<classpath>
 				<pathelement location="${classes}" />
