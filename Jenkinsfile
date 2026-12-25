@@ -32,7 +32,7 @@ pipeline {
         stage('Test') {
             steps {
                 // Uses ephemeral ports only, so it cannot clash with other services on the CI host
-                sh "mvn -f m2/pom.xml -pl jain-sip-testsuite test -Dtest=NIOHandlerConnectionCacheTest"
+                sh "mvn -f m2/pom.xml -pl jain-sip-testsuite test -Dtest=NIOHandlerConnectionCacheTest,NioTlsPendingConnectionTest"
             }
         }
         stage('Save Artifacts') {

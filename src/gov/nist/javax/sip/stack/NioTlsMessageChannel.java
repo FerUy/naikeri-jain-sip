@@ -233,7 +233,9 @@ public class NioTlsMessageChannel extends NioTcpMessageChannel implements NioTls
 	}
 
 	private void checkSocketState() throws IOException {
-		if (socketChannel != null && (!socketChannel.isConnected() || !socketChannel.isOpen())) {
+		// A pending connection is still usable: resetting the engine here would start a second handshake on it.
+		if (socketChannel != null && (!socketChannel.isConnected() || !socketChannel.isOpen())
+				&& !socketChannel.isConnectionPending()) {
 			if (logger.isLoggingEnabled(LogLevels.TRACE_DEBUG))
 				logger.logDebug("Need to reset SSL engine for socket " + socketChannel);
 			try {

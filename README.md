@@ -11,6 +11,7 @@ reference implementation, originally developed at NIST and later maintained by t
 
 * Builds and runs on Java 11.
 * Maven build repaired, with a single version shared by all modules.
+* TLS over NIO no longer restarts the handshake when messages are sent while the connection is still being opened.
 * NIO TCP connections are kept in the connection cache while they are pending or connected, so the next message reuses
   them. Ported from [RestComm/jain-sip PR #208](https://github.com/RestComm/jain-sip/pull/208) by xqs2018.
 
