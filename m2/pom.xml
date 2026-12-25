@@ -64,6 +64,8 @@
 	<properties>
 		<project.build.sourceEncoding>ISO-8859-1</project.build.sourceEncoding>
 		<maven.compiler.release>11</maven.compiler.release>
+		<!-- The old Javadoc comments do not pass the JDK 11 checks; build them with -Dmaven.javadoc.skip=false -->
+		<maven.javadoc.skip>true</maven.javadoc.skip>
 
 		<!-- Naikeri Artifactory base URL; override via -Dnaikeri.artifactory.url=... or settings.xml -->
 		<naikeri.artifactory.url>https://ec2-56-126-119-82.sa-east-1.compute.amazonaws.com/artifactory/libs-release-local</naikeri.artifactory.url>

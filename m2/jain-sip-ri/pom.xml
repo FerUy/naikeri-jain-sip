@@ -25,10 +25,10 @@
 				<configuration>
 					<release>11</release>
 					<includes>
-                                               <include>gov/nist/javax/sip/**</include>
-                                               <include>gov/nist/javax/sdp/**</include>
-                                               <include>gov/nist/core/**</include>
-                                               <include>javax/sdp/**</include>
+                                               <include>gov/nist/javax/sip/**/*.java</include>
+                                               <include>gov/nist/javax/sdp/**/*.java</include>
+                                               <include>gov/nist/core/**/*.java</include>
+                                               <include>javax/sdp/**/*.java</include>
                                        </includes>
 				</configuration>
 			</plugin>

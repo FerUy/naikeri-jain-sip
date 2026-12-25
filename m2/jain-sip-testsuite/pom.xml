@@ -38,7 +38,7 @@
                             <exclude>javax/**</exclude>
                     </excludes>                           
                     <testIncludes>
-                        <testInclude>test/**</testInclude>
+                        <testInclude>test/**/*.java</testInclude>
                     </testIncludes>
                 </configuration>
             </plugin>

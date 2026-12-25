@@ -23,7 +23,7 @@
 			<configuration>
 				<release>11</release>
 				<includes>
-					<include>**/sip/**</include>
+					<include>**/sip/**/*.java</include>
 				</includes>
 			</configuration>
 		</plugin>
